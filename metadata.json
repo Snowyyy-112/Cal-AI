@@ -1,0 +1,7 @@
+{
+  "name": "Copy of CalorieAI",
+  "description": "Smart Eating, Simplified. An AI-powered calorie tracker that identifies meals from photos and provides detailed nutritional breakdowns.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
